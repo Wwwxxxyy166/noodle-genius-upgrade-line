@@ -1,5 +1,9 @@
 import os
 
+# Coordinator pass 2026-12-20: one upgrade only, as the brief asks -
+# yolk plus chili crisp loosened with noodle water, tossed off heat
+# so it stays silky. Glossy, fiery, silk-coated sells the bowl.
+# The line is 164 of 180 characters, one sentence, single line.
 # Drafting notes (kept so the revision trail is visible):
 # Draft 1: 'Add a soft egg and chili oil to make instant noodles taste better.' (true but dull, two upgrades)
 # Draft 2: 'Stir egg yolk and chili crisp into the noodles for a rich sauce.' (closer, no technique)
